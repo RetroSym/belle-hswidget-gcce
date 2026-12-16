@@ -8,7 +8,7 @@ Belle's homescreen publishing API (`HsWidgetPublisher`) takes `std::string` and
 throws C++ exceptions, so it needs Open C++. Mixing Belle's Open C++ headers with
 the FP2 SDK and GCC 3.4 breaks in several ways. This repo is the set of
 workarounds that made it work, taken from
-[RetroBattery](https://github.com/manojanasuri16/RetroBattery).
+[RetroBattery](https://github.com/RetroSym/RetroBattery).
 
 ## Status
 
@@ -60,7 +60,7 @@ SDK=/path/to/symbian-sdk sh setup-belle.sh Nokia_Symbian_Belle_SDK_v1.0.zip
 # then bldmake bldfiles && abld build gcce urel with an mmp like example/mywidget.mmp
 ```
 
-Toolchain: https://github.com/manojanasuri16/symbian-dev-kit
+Toolchain: https://github.com/RetroSym/symbian-dev-kit
 
 ## License
 
