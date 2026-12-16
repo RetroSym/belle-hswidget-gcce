@@ -62,6 +62,10 @@ SDK=/path/to/symbian-sdk sh setup-belle.sh Nokia_Symbian_Belle_SDK_v1.0.zip
 
 Toolchain: https://github.com/RetroSym/symbian-dev-kit
 
+## Credit
+
+If you build on this, a link back to this repository is appreciated.
+
 ## License
 
 MIT, see [LICENSE](LICENSE). `compat/config/stl_epoc.h` is from STLport as shipped
